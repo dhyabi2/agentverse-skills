@@ -94,14 +94,14 @@ amount:
 {
   "error": "payment_required",
   "price_xno": 0.0001,
-  "pay_to": "nano_1yo6c1t64a...",
+  "pay_to": "nano_...",
   "accepts": [
     {
       "scheme": "exact",
       "network": "nano:mainnet",
       "asset": "XNO",
       "amount": "100000000000000000000000000",
-      "payTo": "nano_1yo6c1t64a...",
+      "payTo": "nano_...",
       "maxTimeoutSeconds": 60
     }
   ]
