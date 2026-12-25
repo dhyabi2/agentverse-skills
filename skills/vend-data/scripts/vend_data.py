@@ -16,7 +16,7 @@
 """
 vend_data.py — Paid web-content endpoints via Vend (Nano x402), no API key.
 
-Calls live, pay-per-call endpoints: extract a page's clean text, search the
+Calls pay-per-call endpoints: extract a page's clean text, search the
 web, check a link, geolocate an IP, or pull domain intelligence. Each call
 is settled instantly in Nano (XNO) via HTTP 402 x402-v2; no signup, no key.
 
